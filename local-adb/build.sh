@@ -6,6 +6,7 @@ BT="$SDK/build-tools/${BUILD_TOOLS_VERSION:-34.0.0}"
 ANDROID_JAR="$SDK/platforms/android-${ANDROID_API:-34}/android.jar"
 JAVA_HOME="${JAVA_HOME:-/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home}"
 export JAVA_HOME
+rm -rf build/classes build/dex
 mkdir -p build/classes build/dex
 "$BT/aapt" package -f -M AndroidManifest.xml -I "$ANDROID_JAR" -F build/base.apk
 "$JAVA_HOME/bin/javac" -g -source 8 -target 8 -bootclasspath "$ANDROID_JAR" -d build/classes src/local/aito/localadb/*.java

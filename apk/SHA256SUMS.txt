@@ -1,1 +1,1 @@
-d626f0f1d5fd1030a971e148bf7ab96fc25f14371d10a4d5b1d4a8b5e92d496a  aito-local-adb.apk
+9632ef8b8e30c96b915c81e9e1b325b3be0f1273668b7d065d7e589eb8e5ad33  aito-local-adb.apk
