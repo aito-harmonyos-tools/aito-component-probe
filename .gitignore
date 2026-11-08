@@ -4,3 +4,7 @@ build/
 *.jks
 local.properties
 .DS_Store
+private/
+*.pem
+*.der
+!apk/aito-local-adb.apk
